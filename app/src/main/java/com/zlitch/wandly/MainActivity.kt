@@ -81,7 +81,7 @@ class MainActivity : ComponentActivity() {
   private val perms = registerForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) { pending?.invoke(it); pending = null }
   private val engines = listOf("DuckDuckGo" to "https://duckduckgo.com/?q=", "Google" to "https://www.google.com/search?q=", "Bing" to "https://www.bing.com/search?q=")
   private val furs = listOf("Orange" to 0xFFFFB878, "Cream" to 0xFFFFE6C7, "Strawberry" to 0xFFFFC1CF, "Lavender" to 0xFFD3C2F5, "Mint" to 0xFFBEE8D3)
-  private val walls = listOf("Paper" to 0x00000000L, "Rose" to 0x33FF8FAB, "Sage" to 0x33A4B49A, "Butter" to 0x44E9D58D, "Sky" to 0x338EC5FF)
+  private val walls = listOf("Paper" to 0x00000000L, "Rose" to 0x33FF8FABL, "Sage" to 0x33A4B49AL, "Butter" to 0x44E9D58DL, "Sky" to 0x338EC5FFL)
   private fun share(text: String) = startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text), "Share"))
   private val glyphs = listOf("+ New tab" to "plus", "+ New private" to "lockbox", "Reopen" to "undo", "Bookmarks" to "mark", "History" to "clock",
     "Downloads" to "down", "Downloader" to "down", "Settings" to "gear", "Paste" to "paste", "Find" to "find", "Reader" to "book", "Copy" to "copy",
